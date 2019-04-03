@@ -1,0 +1,6 @@
+* [Lavalink.py](https://github.com/JonnyBoy2000/Lavalink.py)
+* [Lavlink.jar](https://github.com/Frederikam/Lavalink)
+* [Discord.py Rewrite](https://github.com/Rapptz/discord.py/)
+* [Python3.6+](https://www.python.org/)
+* [MongoDb](https://docs.mongodb.com/)
+* [Java Oracle](https://www.oracle.com/java/)
