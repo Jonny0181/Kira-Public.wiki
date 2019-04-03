@@ -1,16 +1,3 @@
-<p align="center">
-  <a href="https://github.com/JonnyBoy2000/Kira-Miki">
-    <img src="kira_banner.png"width="1000" height="200">
-  </a>
-  <p align="center">
-    A multi purpose Discord bot. Made by Jonny™ with ❤!
-    <br/>
-    <a href="https://discord.gg/dbUFDg7">Discord Support</a>
-    |
-    <a href="https://discordapp.com/oauth2/authorize?client_id=538344287843123205&scope=bot&permissions=267779137">Public Invite Link</a>
-  </p>
-</p>
-
 ## Table of Contents
 * [About the Project](#about-the-project)
   * [Built With](#built-with)
