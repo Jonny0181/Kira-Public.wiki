@@ -13,6 +13,3 @@
   <br/>
   PayPal: https://paypal.me/YoungBrooklyn?locale.x=en_US
 </p>
-
-## License
-Distributed under the MIT License. See `LICENSE` for more information.
